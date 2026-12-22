@@ -6,7 +6,7 @@ An open workshop for living geometry. One HTML file, no dependencies, no build s
 
 ![The Composer](screenshot.png)
 
-## What it does
+## Purpose
 
 - **Grow the classical construction one circle at a time** — One Circle, Vesica Piscis, three through six placed around the center, Seed of Life, Flower of Life, Full Flower, then ring upon ring out to 103 rings — around 37,000 circles. The big button (or the arrow keys) walks it; each new circle emerges from behind the existing pattern, animated, so the form unfolds out of itself, and the camera glides outward so the growing pattern always fills the screen
 - **Move through the pattern by hand** — drag with the mouse or a finger to travel, zoom with the wheel or a two-finger pinch toward wherever you point. The camera stays where you put it until the next growth step returns it to self-fitting
